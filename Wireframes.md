@@ -11,6 +11,7 @@
 ### New Game Animation
 
 ### Stages Map
+![map](https://cloud.githubusercontent.com/assets/770699/8398091/630c15bc-1d97-11e5-8343-fc7f7202fa74.jpg)
 
 ### Game
 
