@@ -10,6 +10,6 @@ Assuming that we have the following settings:
 * **Closeness:** How close to the right answer the wrong answers need to be. Percentage value.
 
 ### Rule 1:
-The difficulty level increases as the upper limit, lower limit, number of questions, multiples choices increase and the closeness decreases.
+The difficulty level increases as the upper limit, lower limit, number of questions, and multiples choices increase and the closeness decreases.
 
 
