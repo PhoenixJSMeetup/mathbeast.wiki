@@ -6,7 +6,7 @@
 ![create-account](https://cloud.githubusercontent.com/assets/770699/8397927/6fcb5232-1d91-11e5-8a23-546cef0e4585.jpg)
 
 ### Stats
-![stats](https://cloud.githubusercontent.com/assets/770699/8397975/7c790018-1d93-11e5-88b5-df8ddc49c290.jpg)
+![stats](https://cloud.githubusercontent.com/assets/770699/9190997/ee0e1170-3fb0-11e5-928b-1dafbae84d44.jpg)
 
 ### New Game Animation
 (Needs Wireframes)
